@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нет интернета - Lucky Number</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, #0A0F2A 0%, #1E1A3A 100%);
+            min-height: 100vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .offline-container {
+            max-width: 400px;
+            padding: 40px;
+        }
+        .icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            color: #F5B042;
+        }
+        p {
+            color: #A0A3BD;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #F5B042, #FFC75F);
+            color: #0A0F2A;
+            padding: 12px 30px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .retry-btn {
+            margin-top: 15px;
+            background: rgba(255,255,255,0.1);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="offline-container">
+        <div class="icon">📡</div>
+        <h1>Нет подключения к интернету</h1>
+        <p>Проверьте ваше интернет-соединение и попробуйте снова.</p>
+        <button class="btn" onclick="location.reload()">🔄 Обновить</button>
+        <br>
+        <button class="btn retry-btn" onclick="window.location.href='/'">🏠 На главную</button>
+    </div>
+</body>
+</html>
